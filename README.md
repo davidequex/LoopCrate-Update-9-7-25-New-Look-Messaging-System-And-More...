@@ -7,4 +7,4 @@
 
 **New Messaging System**
 
-<img width="1469" height="794" alt="Screenshot 2025-09-07 at 9 58 44 PM" src="https://github.com/user-attachments/assets/8631e4b2-e72a-4542-87db-eb8228b3b035" />
+<img width="1470" height="798" alt="Screenshot 2025-09-07 at 9 55 59 PM" src="https://github.com/user-attachments/assets/ec284234-ccef-440d-8033-87381be6a997" />
